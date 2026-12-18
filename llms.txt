@@ -17,8 +17,8 @@
 - Tax attorney
 
 ## Guides
-- [Estate Planning in Leawood](https://local-business-guides.github.io/the-eastman-law-firm-leawood/estate-planning-leawood/): If you are asking about estate planning in leawood, start by matching your documents to your family, property, and wishes for medical and financial decisions.
 - [Estate planning Leawood, KS for homeowners](https://local-business-guides.github.io/the-eastman-law-firm-leawood/estate-planning-leawood-ks/): Estate planning Leawood, KS guidance to help homeowners prepare for the future.
+- [Estate Planning in Leawood](https://local-business-guides.github.io/the-eastman-law-firm-leawood/estate-planning-leawood/): If you are asking about estate planning in leawood, start by matching your documents to your family, property, and wishes for medical and financial decisions.
 - [Estate Planning Attorney in Leawood](https://local-business-guides.github.io/the-eastman-law-firm-leawood/estate-planning-attorney-leawood/): If you are searching for an estate planning attorney in leawood, look for a lawyer who can explain which documents fit your family and how to put them in plac
 - [Estate Planning Lawyer in Leawood](https://local-business-guides.github.io/the-eastman-law-firm-leawood/estate-planning-lawyer-leawood/): If you're looking for an estate planning lawyer in Leawood, choose someone who will learn about your family, property, and priorities before suggesting
 - [Will Preparation Leawood?](https://local-business-guides.github.io/the-eastman-law-firm-leawood/will-preparation-leawood/): If you're asking, "will preparation leawood?" a will is a legal document that records who should receive property covered by the will and who you'd like to
@@ -59,4 +59,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/the-eastman-law-firm-leawood/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/the-eastman-law-firm-leawood/news/rss.xml)
-- [Main resource site](https://eastman-law-leawood.localwebsites.chatgpt.site/news/2026-11-24-the-eastman-law-firm-publishes-guide-to-affordable-estate)
+- [Main resource site](https://eastman-law-leawood.localwebsites.chatgpt.site)
